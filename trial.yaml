@@ -77,6 +77,46 @@ rules:
 - DOMAIN-SUFFIX,zte.home,DIRECT
 - DOMAIN-SUFFIX,tplogin.cn,DIRECT
 - DOMAIN-SUFFIX,wifi.cmcc,DIRECT
+- DOMAIN-SUFFIX,kkgithub.com,DIRECT
+- DOMAIN-SUFFIX,bgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,dgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,fgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,hgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,igithub.xyz,DIRECT
+- DOMAIN-SUFFIX,jgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,lgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,4git.xyz,DIRECT
+- DOMAIN-SUFFIX,5git.xyz,DIRECT
+- DOMAIN-SUFFIX,6git.xyz,DIRECT
+- DOMAIN-SUFFIX,mgithub.xyz,DIRECT
+- DOMAIN-SUFFIX,ngithub.xyz,DIRECT
+- DOMAIN-SUFFIX,ogithub.xyz,DIRECT
+- DOMAIN-SUFFIX,pgithub.xyz,DIRECT
+- DOMAIN,hub.whtrys.space,DIRECT
+- DOMAIN-SUFFIX,arx.cc,🛩️ ‍墙内
+- DOMAIN-SUFFIX,mnnx.cc,🛩️ ‍墙内
+- DOMAIN-SUFFIX,jsd.f5.si,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghraw.f5.si,🛩️ ‍墙内
+- DOMAIN,api.v1.mk,🛩️ ‍墙内
+- DOMAIN,api.2c.lol,🛩️ ‍墙内
+- DOMAIN,api-suc.0z.gs,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghp.ci,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghpr.cc,🛩️ ‍墙内
+- DOMAIN-SUFFIX,gitdl.cn,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghproxy.cc,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghproxy.cn,🛩️ ‍墙内
+- DOMAIN-SUFFIX,ghproxy.net,🛩️ ‍墙内
+- DOMAIN,gh.llkk.cc,🛩️ ‍墙内
+- DOMAIN,gh.6yit.com,🛩️ ‍墙内
+- DOMAIN,gh.tryxd.cn,🛩️ ‍墙内
+- DOMAIN,gh.pylas.xyz,🛩️ ‍墙内
+- DOMAIN,gh.nxnow.top,🛩️ ‍墙内
+- DOMAIN,gh.sixyin.com,🛩️ ‍墙内
+- DOMAIN,mirror.v2gh.com,🛩️ ‍墙内
+- DOMAIN,github-mirror.us.kg,🛩️ ‍墙内
+- DOMAIN,proxy.yaoyaoling.net,🛩️ ‍墙内
+- DOMAIN-SUFFIX,githubfast.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,1976f.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,ol.epicgames.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,dizhensubao.getui.com,🛩️ ‍墙内
 - DOMAIN,dl.google.com,🛩️ ‍墙内
@@ -1725,6 +1765,72 @@ rules:
 - IP-CIDR,203.107.1.34/32,📺 ‍B站,no-resolve
 - IP-CIDR,203.107.1.65/32,📺 ‍B站,no-resolve
 - IP-CIDR,203.107.1.66/32,📺 ‍B站,no-resolve
+- DOMAIN,apiintl.biliapi.net,📺 ‍B站
+- DOMAIN-SUFFIX,acg.tv,📺 ‍B站
+- DOMAIN-SUFFIX,b23.tv,📺 ‍B站
+- DOMAIN-SUFFIX,bigfun.cn,📺 ‍B站
+- DOMAIN-SUFFIX,bigfunapp.cn,📺 ‍B站
+- DOMAIN-SUFFIX,biliapi.com,📺 ‍B站
+- DOMAIN-SUFFIX,biliapi.net,📺 ‍B站
+- DOMAIN-SUFFIX,bilibili.co,📺 ‍B站
+- DOMAIN-SUFFIX,biligame.com,📺 ‍B站
+- DOMAIN-SUFFIX,biligame.net,📺 ‍B站
+- DOMAIN-SUFFIX,biliimg.com,📺 ‍B站
+- DOMAIN-SUFFIX,biliintl.co,📺 ‍B站
+- DOMAIN-SUFFIX,bilivideo.cn,📺 ‍B站
+- DOMAIN-SUFFIX,bilivideo.com,📺 ‍B站
+- DOMAIN-SUFFIX,hdslb.com,📺 ‍B站
+- DOMAIN-SUFFIX,im9.com,📺 ‍B站
+- DOMAIN-SUFFIX,smtcdns.net,📺 ‍B站
+- DOMAIN-KEYWORD,anthropic,🤖 ‍AI
+- DOMAIN-KEYWORD,antigravity,🤖 ‍AI
+- DOMAIN-KEYWORD,claude,🤖 ‍AI
+- DOMAIN-KEYWORD,openai,🤖 ‍AI
+- DOMAIN,ai.google.dev,🤖 ‍AI
+- DOMAIN,aistudio.google.com,🤖 ‍AI
+- DOMAIN,api.githubcopilot.com,🤖 ‍AI
+- DOMAIN,api.groq.com,🤖 ‍AI
+- DOMAIN,api.together.xyz,🤖 ‍AI
+- DOMAIN,bard.google.com,🤖 ‍AI
+- DOMAIN,console.groq.com,🤖 ‍AI
+- DOMAIN,copilot-proxy.githubusercontent.com,🤖 ‍AI
+- DOMAIN,gemini.google.com,🤖 ‍AI
+- DOMAIN,geminiweb-pa.clients.google.com,🤖 ‍AI
+- DOMAIN,geminiweb-pa.clients6.google.com,🤖 ‍AI
+- DOMAIN,generativelanguage.googleapis.com,🤖 ‍AI
+- DOMAIN,notebooklm-pa.googleapis.com,🤖 ‍AI
+- DOMAIN,notebooklm.google.com,🤖 ‍AI
+- DOMAIN,sydney.bing.com,🤖 ‍AI
+- DOMAIN-SUFFIX,ai.azure.com,🤖 ‍AI
+- DOMAIN-SUFFIX,auth0.com,🤖 ‍AI
+- DOMAIN-SUFFIX,bard.google.com,🤖 ‍AI
+- DOMAIN-SUFFIX,chatgpt.com,🤖 ‍AI
+- DOMAIN-SUFFIX,clau.de,🤖 ‍AI
+- DOMAIN-SUFFIX,client-api.arkoselabs.com,🤖 ‍AI
+- DOMAIN-SUFFIX,copilot.cloud.microsoft,🤖 ‍AI
+- DOMAIN-SUFFIX,copilot.microsoft.com,🤖 ‍AI
+- DOMAIN-SUFFIX,cursor.com,🤖 ‍AI
+- DOMAIN-SUFFIX,cursor.sh,🤖 ‍AI
+- DOMAIN-SUFFIX,events.statsigapi.net,🤖 ‍AI
+- DOMAIN-SUFFIX,featuregates.org,🤖 ‍AI
+- DOMAIN-SUFFIX,gemini.google.com,🤖 ‍AI
+- DOMAIN-SUFFIX,grazie.ai,🤖 ‍AI
+- DOMAIN-SUFFIX,grazie.aws.intellij.net,🤖 ‍AI
+- DOMAIN-SUFFIX,grok.com,🤖 ‍AI
+- DOMAIN-SUFFIX,identrust.com,🤖 ‍AI
+- DOMAIN-SUFFIX,intercom.io,🤖 ‍AI
+- DOMAIN-SUFFIX,intercomcdn.com,🤖 ‍AI
+- DOMAIN-SUFFIX,jetbrains.ai,🤖 ‍AI
+- DOMAIN-SUFFIX,makersuite.google.com,🤖 ‍AI
+- DOMAIN-SUFFIX,meta.ai,🤖 ‍AI
+- DOMAIN-SUFFIX,mistral.ai,🤖 ‍AI
+- DOMAIN-SUFFIX,notebooklm.google,🤖 ‍AI
+- DOMAIN-SUFFIX,notebooklm.google.com,🤖 ‍AI
+- DOMAIN-SUFFIX,oaistatic.com,🤖 ‍AI
+- DOMAIN-SUFFIX,oaiusercontent.com,🤖 ‍AI
+- DOMAIN-SUFFIX,perplexity.ai,🤖 ‍AI
+- DOMAIN-SUFFIX,sora.com,🤖 ‍AI
+- DOMAIN-SUFFIX,x.ai,🤖 ‍AI
 - DOMAIN-SUFFIX,*2.bahamut.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,000webhost.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,0rz.tw,✈️ ‍起飞
@@ -1929,8 +2035,6 @@ rules:
 - DOMAIN-SUFFIX,anonymouse.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,antd.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,anthonycalzadilla.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,anthropic.auth0.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,anthropic.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,antiwave.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,antpool.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,anuneko.com,✈️ ‍起飞
@@ -2377,7 +2481,6 @@ rules:
 - DOMAIN-SUFFIX,character.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,chat.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,chat.lmsys.org,✈️ ‍起飞
-- DOMAIN-SUFFIX,chatgpt.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,chatgpt.site,✈️ ‍起飞
 - DOMAIN-SUFFIX,chatpdf.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,chaturbate.com,✈️ ‍起飞
@@ -2465,11 +2568,6 @@ rules:
 - DOMAIN-SUFFIX,ck101.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,clashyun.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,classicalguitarblog.net,✈️ ‍起飞
-- DOMAIN-SUFFIX,claude.ai,✈️ ‍起飞
-- DOMAIN-SUFFIX,claude.app,✈️ ‍起飞
-- DOMAIN-SUFFIX,claude.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,claudemcpcontent.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,claudeusercontent.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cldr.unicode.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,clearsurance.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,clementine-player.org,✈️ ‍起飞
@@ -2543,7 +2641,6 @@ rules:
 - DOMAIN-SUFFIX,coolder.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,coolloud.org.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,coolstuffinc.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,copilot.microsoft.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cos-moe.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,cosplayjav.pl,✈️ ‍起飞
 - DOMAIN-SUFFIX,costco.com,✈️ ‍起飞
@@ -2949,7 +3046,6 @@ rules:
 - DOMAIN-SUFFIX,fiddle.jshell.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,figprayer.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,fileflyer.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,files.oaiusercontent.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,filesor.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,financetwitter.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,financialexpress.com,✈️ ‍起飞
@@ -3485,7 +3581,6 @@ rules:
 - DOMAIN-SUFFIX,greenpeace.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,greenvpn.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,grindr.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,grok.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,grokipedia.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,ground.news,✈️ ‍起飞
 - DOMAIN-SUFFIX,gsearch.media,✈️ ‍起飞
@@ -4160,7 +4255,6 @@ rules:
 - DOMAIN-SUFFIX,meripet.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,merit-times.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,messenger.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,meta.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,meta.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,metaaivm.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,metafilter.com,✈️ ‍起飞
@@ -4214,7 +4308,6 @@ rules:
 - DOMAIN-SUFFIX,missav.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,missav.live,✈️ ‍起飞
 - DOMAIN-SUFFIX,missav.ws,✈️ ‍起飞
-- DOMAIN-SUFFIX,mistral.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,mitbbs.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,miuipolska.pl,✈️ ‍起飞
 - DOMAIN-SUFFIX,mixero.com,✈️ ‍起飞
@@ -4511,7 +4604,6 @@ rules:
 - DOMAIN-SUFFIX,ooni.io,✈️ ‍起飞
 - DOMAIN-SUFFIX,ooni.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,open.firstory.me,✈️ ‍起飞
-- DOMAIN-SUFFIX,openai.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,openapi-quote.longbridge.cn,✈️ ‍起飞
 - DOMAIN-SUFFIX,openapi-trade.longbridge.cn,✈️ ‍起飞
 - DOMAIN-SUFFIX,openapi.longbridge.cn,✈️ ‍起飞
@@ -4602,7 +4694,6 @@ rules:
 - DOMAIN-SUFFIX,perfect-privacy.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,periscope.tv,✈️ ‍起飞
 - DOMAIN-SUFFIX,perma.cc,✈️ ‍起飞
-- DOMAIN-SUFFIX,perplexity.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,pewresearch.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,phayul.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,phmsociety.org,✈️ ‍起飞
@@ -5075,7 +5166,6 @@ rules:
 - DOMAIN-SUFFIX,solv.finance,✈️ ‍起飞
 - DOMAIN-SUFFIX,somee.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,songjianjun.com,✈️ ‍起飞
-- DOMAIN-SUFFIX,sora.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,sorting-algorithms.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,sos.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,sosad.fun,✈️ ‍起飞
@@ -5940,7 +6030,6 @@ rules:
 - DOMAIN-SUFFIX,x-art.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,x-berry.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,x-wall.org,✈️ ‍起飞
-- DOMAIN-SUFFIX,x.ai,✈️ ‍起飞
 - DOMAIN-SUFFIX,x.co,✈️ ‍起飞
 - DOMAIN-SUFFIX,x.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,x.company,✈️ ‍起飞
@@ -6234,17 +6323,6 @@ rules:
 - DOMAIN-SUFFIX,hao123img.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,jomodns.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,yunjiasu-cdn.net,🛩️ ‍墙内
-- DOMAIN-SUFFIX,acg.tv,🛩️ ‍墙内
-- DOMAIN-SUFFIX,b23.tv,🛩️ ‍墙内
-- DOMAIN-SUFFIX,biliapi.com,🛩️ ‍墙内
-- DOMAIN-SUFFIX,biliapi.net,🛩️ ‍墙内
-- DOMAIN-SUFFIX,biliintl.co,🛩️ ‍墙内
-- DOMAIN-SUFFIX,biligame.com,🛩️ ‍墙内
-- DOMAIN-SUFFIX,biligame.net,🛩️ ‍墙内
-- DOMAIN-SUFFIX,bilivideo.com,🛩️ ‍墙内
-- DOMAIN-SUFFIX,hdslb.com,🛩️ ‍墙内
-- DOMAIN-SUFFIX,im9.com,🛩️ ‍墙内
-- DOMAIN-SUFFIX,smtcdns.net,🛩️ ‍墙内
 - DOMAIN-SUFFIX,amemv.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,bdxiguaimg.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,bdxiguastatic.com,🛩️ ‍墙内
